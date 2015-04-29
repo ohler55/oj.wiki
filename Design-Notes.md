@@ -8,7 +8,7 @@ The Reader is defined in reader.h and is struct that represented an object that 
 
 On the output side the callback functions such as 'start_hash' represent the method of the parser. By assigning different functions to those members the parser is effectively subclassed to be either the object, compat, strict, or SCP parsers. In a future release those callbacks and the specifics of each parser may be pulled out to become the handlers.
 
-![](http://www.ohler.com/dev/oj_misc/release_notes.html)
+![](http://www.ohler.com/dev/oj_misc/parser.jpg)
 
 The SCP parser functions are set in scp.c. This is the simplest handler. The functions are set when the oj_sc_parse() function is called. The functions themselves simply call a Ruby handler. An optimization used for this and other parsers is that if the Ruby handler does not implement a specific method then the callback to the Ruby handler is not called. The overhead of even calling a Ruby method has a significant impact on performance.
 
