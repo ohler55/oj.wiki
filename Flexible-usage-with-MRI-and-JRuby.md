@@ -20,6 +20,10 @@ if RUBY_ENGINE == 'ruby'
       Oj.dump object
     end
 
+    def self.generate object, opts = {}
+      Oj.generate object, opts
+    end
+
   end
 
 end
