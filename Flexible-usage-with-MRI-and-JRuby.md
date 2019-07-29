@@ -24,3 +24,5 @@ if RUBY_ENGINE == 'ruby'
 
 end
 ```
+
+See https://github.com/ohler55/oj/issues/456
